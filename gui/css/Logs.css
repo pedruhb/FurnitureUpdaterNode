@@ -1,0 +1,228 @@
+.mediaViewInfo {
+	--web-view-name: Logs;
+	--web-view-id: Logs;
+	--web-scale-on-resize: true;
+	--web-enable-deep-linking: true;
+}
+:root {
+	--web-view-ids: Logs;
+}
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	border: none;
+}
+#Logs {
+	position: absolute;
+	width: 406px;
+	height: 353px;
+	overflow: hidden;
+	--web-view-name: Logs;
+	--web-view-id: Logs;
+	--web-scale-on-resize: true;
+	--web-enable-deep-linking: true;
+}
+#Background {
+	fill: rgba(255,255,255,1);
+	stroke: rgba(112,112,112,0.302);
+	stroke-width: 1px;
+	stroke-linejoin: miter;
+	stroke-linecap: butt;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Background {
+	filter: drop-shadow(0px 3px 14px rgba(0, 0, 0, 0.161));
+	position: absolute;
+	overflow: visible;
+	width: 431px;
+	height: 374px;
+	left: 10px;
+	top: 8px;
+}
+#BarraSuperior {
+	position: absolute;
+	width: 387px;
+	height: 23px;
+	left: 11px;
+	top: 9px;
+	overflow: visible;
+}
+#FundoBarra {
+	fill: rgba(243,243,243,1);
+}
+.FundoBarra {
+	position: absolute;
+	overflow: visible;
+	width: 387px;
+	height: 23px;
+	left: 0px;
+	top: 0px;
+}
+#PHB_FURNITURE_UPDATER {
+	left: 117px;
+	top: 5px;
+	position: absolute;
+	overflow: visible;
+	width: 153px;
+	height: 17px;
+	text-align: left;
+	font-family: Montserrat;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 11px;
+	color: rgba(112,112,112,1);
+}
+#Fechar {
+	position: absolute;
+	width: 10.932px;
+	height: 10.932px;
+	left: 365.206px;
+	top: 6.895px;
+	overflow: visible;
+}
+#Linha_1 {
+	fill: transparent;
+	stroke: rgba(112,112,112,1);
+	stroke-width: 1px;
+	stroke-linejoin: miter;
+	stroke-linecap: butt;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Linha_1 {
+	overflow: visible;
+	position: absolute;
+	width: 11.639px;
+	height: 11.639px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Linha_2 {
+	fill: transparent;
+	stroke: rgba(112,112,112,1);
+	stroke-width: 1px;
+	stroke-linejoin: miter;
+	stroke-linecap: butt;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Linha_2 {
+	overflow: visible;
+	position: absolute;
+	width: 11.639px;
+	height: 11.639px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Minimizar {
+	fill: rgba(0,0,0,0);
+	stroke: rgba(112,112,112,1);
+	stroke-width: 1px;
+	stroke-linejoin: miter;
+	stroke-linecap: butt;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Minimizar {
+	overflow: visible;
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	left: 342.129px;
+	top: 12.968px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Grade {
+	position: absolute;
+	width: 378px;
+	height: 257px;
+	left: 15px;
+	top: 38px;
+	overflow: visible;
+}
+#Retngulo_12 {
+	fill: rgba(243,243,243,1);
+}
+.Retngulo_12 {
+	position: absolute;
+	overflow: visible;
+	width: 378px;
+	height: 257px;
+	left: 0px;
+	top: 0px;
+}
+#SelectPage {
+	position: absolute;
+	width: 124px;
+	height: 43px;
+	left: 109px;
+	top: 182px;
+	display: none;
+	overflow: visible;
+}
+#Create_Page {
+	left: 27px;
+	top: 0px;
+	position: absolute;
+	overflow: visible;
+	width: 74px;
+	white-space: nowrap;
+	text-align: left;
+	font-family: Montserrat;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 12px;
+	color: rgba(112,112,112,1);
+}
+#Select {
+	fill: rgba(255,255,255,1);
+	stroke: rgba(112,112,112,1);
+	stroke-width: 1px;
+	stroke-linejoin: miter;
+	stroke-linecap: butt;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Select {
+	position: absolute;
+	overflow: visible;
+	width: 124px;
+	height: 24px;
+	left: 0px;
+	top: 19px;
+}
+#Retngulo_19 {
+	fill: rgba(255,255,255,1);
+	stroke: rgba(112,112,112,1);
+	stroke-width: 1px;
+	stroke-linejoin: miter;
+	stroke-linecap: butt;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Retngulo_19 {
+	position: absolute;
+	overflow: visible;
+	width: 85px;
+	height: 30px;
+	left: 163px;
+	top: 302px;
+}
+#CLEAR {
+	left: 182px;
+	top: 308px;
+	position: absolute;
+	overflow: visible;
+	width: 49px;
+	white-space: nowrap;
+	text-align: left;
+	font-family: Montserrat;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 14px;
+	color: rgba(112,112,112,1);
+}

@@ -1,0 +1,2823 @@
+.mediaViewInfo {
+	--web-view-name: Principal;
+	--web-view-id: Principal;
+	--web-scale-on-resize: true;
+	--web-enable-deep-linking: true;
+}
+:root {
+	--web-view-ids: Principal;
+}
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	border: none;
+}
+#Principal {
+	position: absolute;
+	width: 686px;
+	height: 624px;
+	overflow: hidden;
+	--web-view-name: Principal;
+	--web-view-id: Principal;
+	--web-scale-on-resize: true;
+	--web-enable-deep-linking: true;
+}
+#Background {
+	fill: rgba(255,255,255,1);
+	stroke: rgba(112,112,112,0.302);
+	stroke-width: 1px;
+	stroke-linejoin: miter;
+	stroke-linecap: butt;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Background {
+	/* filter: drop-shadow(0px 3px 14px rgba(0, 0, 0, 0.161)); */
+	box-shadow: inset 0 0 1em gold, 0 0 0.5em #0000009e;
+	position: absolute;
+	overflow: visible;
+	width: 666px;
+	height: 603px;
+	left: 10px;
+	top: 13px;
+	border-radius: 8px;
+}
+#Caminho_5 {
+	fill: rgba(243,243,243,1);
+}
+.Caminho_5 {
+	overflow: visible;
+	position: absolute;
+	width: 664px;
+	height: 421px;
+	left: 11px;
+	top: 101px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Item {
+	position: absolute;
+	width: 53px;
+	height: 50px;
+	left: 200px;
+	top: 109px;
+	overflow: visible;
+}
+#background_select {
+	fill: rgba(255,255,255,1);
+}
+.background_select {
+	position: absolute;
+	overflow: visible;
+	width: 172px;
+	height: 410px;
+	left: 16px;
+	top: 107px;
+}
+#SelectFurniline {
+	/* position: absolute; */
+	/* width: 161px; */
+	/* height: 23px; */
+	/* left: 21px; */
+	/* top: 114px; */
+	/* overflow: visible; */
+}
+#furnilineItem {
+	/* position: absolute; */
+	/* width: 161px; */
+	height: 26px;
+	/* left: 0px; */
+	/* top: 0px; */
+	/* overflow: visible; */
+}
+#Retngulo_16 {
+	fill: rgba(255,255,255,1);
+	stroke: rgba(112,112,112,1);
+	stroke-width: 1px;
+	stroke-linejoin: miter;
+	stroke-linecap: butt;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Retngulo_16 {
+	/* position: absolute; */
+	/* overflow: visible; */
+	/* width: 161px; */
+	/* height: 23px; */
+	/* left: 0px; */
+	/* top: 0px; */
+}
+#vaporwave {
+	left: 10px;
+	top: 4px;
+	/* position: absolute; */
+	overflow: visible;
+	width: 61px;
+	white-space: nowrap;
+	text-align: left;
+	font-family: Montserrat;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 11px;
+	color: rgba(112,112,112,1);
+}
+#Icon_awesome-arrow-alt-circle- {
+	fill: rgba(112,112,112,1);
+}
+.Icon_awesome-arrow-alt-circle- {
+	/* overflow: visible; */
+	/* position: absolute; */
+	width: 13.313px;
+	height: 13.313px;
+	left: 141.125px;
+	top: 4.844px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Footer {
+	position: absolute;
+	width: 666px;
+	height: 21px;
+	left: 10px;
+	top: 594px;
+	overflow: visible;
+}
+#Background_q {
+	fill: rgba(255,255,255,1);
+	stroke: rgba(112,112,112,0.302);
+	stroke-width: 1px;
+	stroke-linejoin: miter;
+	stroke-linecap: butt;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Background_q {
+	filter: drop-shadow(0px 3px 14px rgba(0, 0, 0, 0.161));
+	position: absolute;
+	overflow: visible;
+	width: 708px;
+	height: 63px;
+	left: 0px;
+	top: 0px;
+}
+#v10 {
+	left: 631px;
+	top: 0px;
+	position: absolute;
+	overflow: visible;
+	width: 24px;
+	white-space: nowrap;
+	text-align: left;
+	font-family: Segoe UI;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 13px;
+	color: rgba(112,112,112,1);
+}
+#Loading_furnidataxml_from_http {
+	left: 6px;
+	top: 3px;
+	position: absolute;
+	overflow: visible;
+	width: 406px;
+	white-space: nowrap;
+	text-align: left;
+	font-family: Montserrat;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 11px;
+	color: rgba(112,112,112,1);
+}
+#AddItemsBottom {
+	position: absolute;
+	width: 664px;
+	height: 72px;
+	left: 11px;
+	top: 522px;
+	overflow: visible;
+}
+#Retngulo_13 {
+	fill: rgba(251,251,251,1);
+}
+.Retngulo_13 {
+	position: absolute;
+	overflow: visible;
+	width: 664px;
+	height: 72px;
+	left: 0px;
+	top: 0px;
+}
+#Floor_Items_0 {
+	left: 13px;
+	top: 8px;
+	position: absolute;
+	overflow: visible;
+	width: 103px;
+	white-space: nowrap;
+	text-align: left;
+	font-family: Montserrat;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 15px;
+	color: rgba(112,112,112,1);
+}
+#AddItemsButton {
+	position: absolute;
+	width: 184px;
+	height: 33px;
+	left: 240px;
+	top: 20px;
+	overflow: visible;
+}
+#Retngulo_14 {
+	fill: rgba(255,255,255,1);
+	stroke: rgba(112,112,112,1);
+	stroke-width: 1px;
+	stroke-linejoin: miter;
+	stroke-linecap: butt;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Retngulo_14 {
+	position: absolute;
+	overflow: visible;
+	width: 184px;
+	height: 33px;
+	left: 0px;
+	top: 0px;
+}
+#ADD_ITEMS {
+	left: 40px;
+	top: 5px;
+	position: absolute;
+	overflow: visible;
+	width: 105px;
+	white-space: nowrap;
+	text-align: center;
+	font-family: Montserrat;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 18px;
+	color: rgba(112,112,112,1);
+}
+#Wall_Items_0 {
+	left: 13px;
+	top: 27px;
+	position: absolute;
+	overflow: visible;
+	width: 97px;
+	white-space: nowrap;
+	text-align: left;
+	font-family: Montserrat;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 15px;
+	color: rgba(112,112,112,1);
+}
+#Total_Items_0 {
+	left: 13px;
+	top: 46px;
+	position: absolute;
+	overflow: visible;
+	width: 101px;
+	white-space: nowrap;
+	text-align: left;
+	font-family: Montserrat;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 15px;
+	color: rgba(112,112,112,1);
+}
+#BarraSuperior {
+	position: absolute;
+	width: 664px;
+	height: 88px;
+	left: 11px;
+	top: 13px;
+	overflow: visible;
+}
+#Background_ {
+	fill: rgba(255,255,255,1);
+}
+.Background_ {
+	overflow: visible;
+	position: absolute;
+	width: 664px;
+	height: 88px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#FundoBarra {
+	fill: rgba(243,243,243,1);
+}
+.FundoBarra {
+	position: absolute;
+	overflow: visible;
+	width: 664px;
+	height: 19px;
+	left: 0px;
+	top: 0px;
+}
+#PHB_FURNITURE_UPDATER {
+	left: 255px;
+	top: 3px;
+	position: absolute;
+	overflow: visible;
+	width: 156px;
+	height: 14px;
+	text-align: left;
+	font-family: Montserrat;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 11px;
+	color: rgba(112,112,112,1);
+}
+#Fechar {
+	position: absolute;
+	width: 9px;
+	height: 9px;
+	left: 645.5px;
+	top: 5.5px;
+	overflow: visible;
+}
+#Linha_1 {
+	fill: transparent;
+	stroke: rgba(112,112,112,1);
+	stroke-width: 1px;
+	stroke-linejoin: miter;
+	stroke-linecap: butt;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Linha_1 {
+	overflow: visible;
+	position: absolute;
+	width: 9.707px;
+	height: 9.707px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Linha_2 {
+	fill: transparent;
+	stroke: rgba(112,112,112,1);
+	stroke-width: 1px;
+	stroke-linejoin: miter;
+	stroke-linecap: butt;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Linha_2 {
+	overflow: visible;
+	position: absolute;
+	width: 9.707px;
+	height: 9.707px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Minimizar {
+	fill: transparent;
+	stroke: rgba(112,112,112,1);
+	stroke-width: 1px;
+	stroke-linejoin: miter;
+	stroke-linecap: butt;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Minimizar {
+	overflow: visible;
+	position: absolute;
+	width: 12px;
+	height: 1px;
+	left: 626.5px;
+	top: 10.5px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#HomeButton {
+	position: absolute;
+	width: 95.125px;
+	height: 36px;
+	left: 161.37px;
+	top: 37px;
+	overflow: visible;
+}
+#RetanguloHome {
+	fill: rgba(243,243,243,1);
+	stroke: rgba(112,112,112,1);
+	stroke-width: 1px;
+	stroke-linejoin: miter;
+	stroke-linecap: butt;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.RetanguloHome {
+	overflow: visible;
+	position: absolute;
+	width: 95.125px;
+	height: 36px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#HomeButtonText {
+	left: 18.63px;
+	top: 6px;
+	position: absolute;
+	overflow: visible;
+	width: 59px;
+	white-space: nowrap;
+	text-align: center;
+	font-family: Montserrat;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 18px;
+	color: rgba(112,112,112,1);
+}
+#AboutButton {
+	position: absolute;
+	width: 95.125px;
+	height: 36px;
+	left: 406.508px;
+	top: 37px;
+	overflow: visible;
+}
+#RetanguloAbout {
+	fill: rgba(255,255,255,1);
+	stroke: rgba(112,112,112,1);
+	stroke-width: 1px;
+	stroke-linejoin: miter;
+	stroke-linecap: butt;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.RetanguloAbout {
+	overflow: visible;
+	position: absolute;
+	width: 95.125px;
+	height: 36px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#AboutButtonText {
+	left: 14.35px;
+	top: 6px;
+	position: absolute;
+	overflow: visible;
+	width: 67px;
+	white-space: nowrap;
+	text-align: center;
+	font-family: Montserrat;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 18px;
+	color: rgba(112,112,112,1);
+}
+#ConfigButton {
+	position: absolute;
+	width: 95.125px;
+	height: 36px;
+	left: 283.939px;
+	top: 37px;
+	overflow: visible;
+}
+#RetanguloConfig {
+	fill: rgba(255,255,255,1);
+	stroke: rgba(112,112,112,1);
+	stroke-width: 1px;
+	stroke-linejoin: miter;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.RetanguloConfig {
+	overflow: visible;
+	position: absolute;
+	width: 95.125px;
+	height: 36px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#ConfigButtonText {
+	left: 10.35px;
+	top: 6px;
+	position: absolute;
+	overflow: visible;
+	width: 75px;
+	white-space: nowrap;
+	text-align: center;
+	font-family: Montserrat;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 18px;
+	color: rgba(112,112,112,1);
+}
+#Retngulo_17 {
+	fill: rgba(255,255,255,1);
+}
+.Retngulo_17 {
+	position: absolute;
+	overflow: visible;
+	width: 474px;
+	height: 410px;
+	left: 195px;
+	top: 107px;
+}
+#Repetio_de_grade_1 {
+	position: absolute;
+	width: 469px;
+	height: 401px;
+	left: 196px;
+	top: 111px;
+	overflow: hidden;
+}
+#Repetio_de_grade_1_0 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 4px;
+	top: 4px;
+	overflow: visible;
+}
+#cvpfLI2 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_1 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 43px;
+	top: 4px;
+	overflow: visible;
+}
+#cvpfLI2_bn {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_2 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 82px;
+	top: 4px;
+	overflow: visible;
+}
+#cvpfLI2_bp {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_3 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 121px;
+	top: 4px;
+	overflow: visible;
+}
+#cvpfLI2_br {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_4 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 160px;
+	top: 4px;
+	overflow: visible;
+}
+#cvpfLI2_bt {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_5 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 199px;
+	top: 4px;
+	overflow: visible;
+}
+#cvpfLI2_bv {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_6 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 238px;
+	top: 4px;
+	overflow: visible;
+}
+#cvpfLI2_bx {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_7 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 277px;
+	top: 4px;
+	overflow: visible;
+}
+#cvpfLI2_bz {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_8 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 316px;
+	top: 4px;
+	overflow: visible;
+}
+#cvpfLI2_b {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_9 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 355px;
+	top: 4px;
+	overflow: visible;
+}
+#cvpfLI2_ca {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_10 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 394px;
+	top: 4px;
+	overflow: visible;
+}
+#cvpfLI2_cb {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_11 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 433px;
+	top: 4px;
+	overflow: visible;
+}
+#cvpfLI2_cc {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_12 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 472px;
+	top: 4px;
+	overflow: visible;
+}
+#cvpfLI2_cd {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_13 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 4px;
+	top: 44px;
+	overflow: visible;
+}
+#cvpfLI2_ce {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_14 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 43px;
+	top: 44px;
+	overflow: visible;
+}
+#cvpfLI2_cf {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_15 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 82px;
+	top: 44px;
+	overflow: visible;
+}
+#cvpfLI2_cg {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_16 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 121px;
+	top: 44px;
+	overflow: visible;
+}
+#cvpfLI2_ch {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_17 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 160px;
+	top: 44px;
+	overflow: visible;
+}
+#cvpfLI2_cj {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_18 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 199px;
+	top: 44px;
+	overflow: visible;
+}
+#cvpfLI2_cl {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_19 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 238px;
+	top: 44px;
+	overflow: visible;
+}
+#cvpfLI2_cn {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_20 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 277px;
+	top: 44px;
+	overflow: visible;
+}
+#cvpfLI2_cp {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_21 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 316px;
+	top: 44px;
+	overflow: visible;
+}
+#cvpfLI2_cr {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_22 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 355px;
+	top: 44px;
+	overflow: visible;
+}
+#cvpfLI2_ct {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_23 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 394px;
+	top: 44px;
+	overflow: visible;
+}
+#cvpfLI2_cv {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_24 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 433px;
+	top: 44px;
+	overflow: visible;
+}
+#cvpfLI2_cx {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_25 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 472px;
+	top: 44px;
+	overflow: visible;
+}
+#cvpfLI2_cz {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_26 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 4px;
+	top: 84px;
+	overflow: visible;
+}
+#cvpfLI2_c {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_27 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 43px;
+	top: 84px;
+	overflow: visible;
+}
+#cvpfLI2_da {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_28 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 82px;
+	top: 84px;
+	overflow: visible;
+}
+#cvpfLI2_db {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_29 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 121px;
+	top: 84px;
+	overflow: visible;
+}
+#cvpfLI2_dc {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_30 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 160px;
+	top: 84px;
+	overflow: visible;
+}
+#cvpfLI2_dd {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_31 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 199px;
+	top: 84px;
+	overflow: visible;
+}
+#cvpfLI2_de {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_32 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 238px;
+	top: 84px;
+	overflow: visible;
+}
+#cvpfLI2_df {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_33 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 277px;
+	top: 84px;
+	overflow: visible;
+}
+#cvpfLI2_dg {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_34 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 316px;
+	top: 84px;
+	overflow: visible;
+}
+#cvpfLI2_dh {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_35 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 355px;
+	top: 84px;
+	overflow: visible;
+}
+#cvpfLI2_dj {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_36 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 394px;
+	top: 84px;
+	overflow: visible;
+}
+#cvpfLI2_dl {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_37 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 433px;
+	top: 84px;
+	overflow: visible;
+}
+#cvpfLI2_dn {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_38 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 472px;
+	top: 84px;
+	overflow: visible;
+}
+#cvpfLI2_dp {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_39 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 4px;
+	top: 124px;
+	overflow: visible;
+}
+#cvpfLI2_dr {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_40 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 43px;
+	top: 124px;
+	overflow: visible;
+}
+#cvpfLI2_dt {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_41 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 82px;
+	top: 124px;
+	overflow: visible;
+}
+#cvpfLI2_dv {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_42 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 121px;
+	top: 124px;
+	overflow: visible;
+}
+#cvpfLI2_dx {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_43 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 160px;
+	top: 124px;
+	overflow: visible;
+}
+#cvpfLI2_dz {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_44 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 199px;
+	top: 124px;
+	overflow: visible;
+}
+#cvpfLI2_d {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_45 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 238px;
+	top: 124px;
+	overflow: visible;
+}
+#cvpfLI2_ea {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_46 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 277px;
+	top: 124px;
+	overflow: visible;
+}
+#cvpfLI2_eb {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_47 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 316px;
+	top: 124px;
+	overflow: visible;
+}
+#cvpfLI2_ec {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_48 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 355px;
+	top: 124px;
+	overflow: visible;
+}
+#cvpfLI2_ed {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_49 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 394px;
+	top: 124px;
+	overflow: visible;
+}
+#cvpfLI2_ee {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_50 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 433px;
+	top: 124px;
+	overflow: visible;
+}
+#cvpfLI2_ef {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_51 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 472px;
+	top: 124px;
+	overflow: visible;
+}
+#cvpfLI2_eg {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_52 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 4px;
+	top: 164px;
+	overflow: visible;
+}
+#cvpfLI2_eh {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_53 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 43px;
+	top: 164px;
+	overflow: visible;
+}
+#cvpfLI2_ej {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_54 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 82px;
+	top: 164px;
+	overflow: visible;
+}
+#cvpfLI2_el {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_55 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 121px;
+	top: 164px;
+	overflow: visible;
+}
+#cvpfLI2_en {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_56 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 160px;
+	top: 164px;
+	overflow: visible;
+}
+#cvpfLI2_ep {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_57 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 199px;
+	top: 164px;
+	overflow: visible;
+}
+#cvpfLI2_er {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_58 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 238px;
+	top: 164px;
+	overflow: visible;
+}
+#cvpfLI2_et {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_59 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 277px;
+	top: 164px;
+	overflow: visible;
+}
+#cvpfLI2_ev {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_60 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 316px;
+	top: 164px;
+	overflow: visible;
+}
+#cvpfLI2_ex {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_61 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 355px;
+	top: 164px;
+	overflow: visible;
+}
+#cvpfLI2_ez {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_62 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 394px;
+	top: 164px;
+	overflow: visible;
+}
+#cvpfLI2_e {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_63 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 433px;
+	top: 164px;
+	overflow: visible;
+}
+#cvpfLI2_fa {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_64 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 472px;
+	top: 164px;
+	overflow: visible;
+}
+#cvpfLI2_fb {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_65 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 4px;
+	top: 204px;
+	overflow: visible;
+}
+#cvpfLI2_fc {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_66 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 43px;
+	top: 204px;
+	overflow: visible;
+}
+#cvpfLI2_fd {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_67 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 82px;
+	top: 204px;
+	overflow: visible;
+}
+#cvpfLI2_fe {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_68 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 121px;
+	top: 204px;
+	overflow: visible;
+}
+#cvpfLI2_ff {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_69 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 160px;
+	top: 204px;
+	overflow: visible;
+}
+#cvpfLI2_fg {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_70 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 199px;
+	top: 204px;
+	overflow: visible;
+}
+#cvpfLI2_fh {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_71 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 238px;
+	top: 204px;
+	overflow: visible;
+}
+#cvpfLI2_fj {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_72 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 277px;
+	top: 204px;
+	overflow: visible;
+}
+#cvpfLI2_fl {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_73 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 316px;
+	top: 204px;
+	overflow: visible;
+}
+#cvpfLI2_fn {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_74 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 355px;
+	top: 204px;
+	overflow: visible;
+}
+#cvpfLI2_fp {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_75 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 394px;
+	top: 204px;
+	overflow: visible;
+}
+#cvpfLI2_fr {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_76 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 433px;
+	top: 204px;
+	overflow: visible;
+}
+#cvpfLI2_ft {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_77 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 472px;
+	top: 204px;
+	overflow: visible;
+}
+#cvpfLI2_fv {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_78 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 4px;
+	top: 244px;
+	overflow: visible;
+}
+#cvpfLI2_fx {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_79 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 43px;
+	top: 244px;
+	overflow: visible;
+}
+#cvpfLI2_fz {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_80 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 82px;
+	top: 244px;
+	overflow: visible;
+}
+#cvpfLI2_f {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_81 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 121px;
+	top: 244px;
+	overflow: visible;
+}
+#cvpfLI2_ga {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_82 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 160px;
+	top: 244px;
+	overflow: visible;
+}
+#cvpfLI2_gb {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_83 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 199px;
+	top: 244px;
+	overflow: visible;
+}
+#cvpfLI2_gc {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_84 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 238px;
+	top: 244px;
+	overflow: visible;
+}
+#cvpfLI2_gd {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_85 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 277px;
+	top: 244px;
+	overflow: visible;
+}
+#cvpfLI2_ge {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_86 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 316px;
+	top: 244px;
+	overflow: visible;
+}
+#cvpfLI2_gf {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_87 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 355px;
+	top: 244px;
+	overflow: visible;
+}
+#cvpfLI2_gg {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_88 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 394px;
+	top: 244px;
+	overflow: visible;
+}
+#cvpfLI2_gh {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_89 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 433px;
+	top: 244px;
+	overflow: visible;
+}
+#cvpfLI2_gj {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_90 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 472px;
+	top: 244px;
+	overflow: visible;
+}
+#cvpfLI2_gl {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_91 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 4px;
+	top: 284px;
+	overflow: visible;
+}
+#cvpfLI2_gn {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_92 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 43px;
+	top: 284px;
+	overflow: visible;
+}
+#cvpfLI2_gp {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_93 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 82px;
+	top: 284px;
+	overflow: visible;
+}
+#cvpfLI2_gr {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_94 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 121px;
+	top: 284px;
+	overflow: visible;
+}
+#cvpfLI2_gt {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_95 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 160px;
+	top: 284px;
+	overflow: visible;
+}
+#cvpfLI2_gv {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_96 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 199px;
+	top: 284px;
+	overflow: visible;
+}
+#cvpfLI2_gx {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_97 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 238px;
+	top: 284px;
+	overflow: visible;
+}
+#cvpfLI2_gz {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_98 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 277px;
+	top: 284px;
+	overflow: visible;
+}
+#cvpfLI2_g {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_99 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 316px;
+	top: 284px;
+	overflow: visible;
+}
+#cvpfLI2_ha {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_100 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 355px;
+	top: 284px;
+	overflow: visible;
+}
+#cvpfLI2_hb {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_101 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 394px;
+	top: 284px;
+	overflow: visible;
+}
+#cvpfLI2_hc {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_102 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 433px;
+	top: 284px;
+	overflow: visible;
+}
+#cvpfLI2_hd {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_103 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 472px;
+	top: 284px;
+	overflow: visible;
+}
+#cvpfLI2_he {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_104 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 4px;
+	top: 324px;
+	overflow: visible;
+}
+#cvpfLI2_hf {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_105 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 43px;
+	top: 324px;
+	overflow: visible;
+}
+#cvpfLI2_hg {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_106 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 82px;
+	top: 324px;
+	overflow: visible;
+}
+#cvpfLI2_hh {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_107 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 121px;
+	top: 324px;
+	overflow: visible;
+}
+#cvpfLI2_hj {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_108 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 160px;
+	top: 324px;
+	overflow: visible;
+}
+#cvpfLI2_hl {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_109 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 199px;
+	top: 324px;
+	overflow: visible;
+}
+#cvpfLI2_hn {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_110 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 238px;
+	top: 324px;
+	overflow: visible;
+}
+#cvpfLI2_hp {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_111 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 277px;
+	top: 324px;
+	overflow: visible;
+}
+#cvpfLI2_hr {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_112 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 316px;
+	top: 324px;
+	overflow: visible;
+}
+#cvpfLI2_ht {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_113 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 355px;
+	top: 324px;
+	overflow: visible;
+}
+#cvpfLI2_hv {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_114 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 394px;
+	top: 324px;
+	overflow: visible;
+}
+#cvpfLI2_hx {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_115 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 433px;
+	top: 324px;
+	overflow: visible;
+}
+#cvpfLI2_hz {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_116 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 472px;
+	top: 324px;
+	overflow: visible;
+}
+#cvpfLI2_h {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_117 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 4px;
+	top: 364px;
+	overflow: visible;
+}
+#cvpfLI2_ia {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_118 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 43px;
+	top: 364px;
+	overflow: visible;
+}
+#cvpfLI2_ib {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_119 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 82px;
+	top: 364px;
+	overflow: visible;
+}
+#cvpfLI2_ic {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_120 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 121px;
+	top: 364px;
+	overflow: visible;
+}
+#cvpfLI2_id {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_121 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 160px;
+	top: 364px;
+	overflow: visible;
+}
+#cvpfLI2_ie {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_122 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 199px;
+	top: 364px;
+	overflow: visible;
+}
+#cvpfLI2_if {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_123 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 238px;
+	top: 364px;
+	overflow: visible;
+}
+#cvpfLI2_ig {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_124 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 277px;
+	top: 364px;
+	overflow: visible;
+}
+#cvpfLI2_ih {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_125 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 316px;
+	top: 364px;
+	overflow: visible;
+}
+#cvpfLI2_ij {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_126 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 355px;
+	top: 364px;
+	overflow: visible;
+}
+#cvpfLI2_il {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_127 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 394px;
+	top: 364px;
+	overflow: visible;
+}
+#cvpfLI2_in {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_128 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 433px;
+	top: 364px;
+	overflow: visible;
+}
+#cvpfLI2_ip {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_129 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 472px;
+	top: 364px;
+	overflow: visible;
+}
+#cvpfLI2_ir {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_130 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 4px;
+	top: 404px;
+	overflow: visible;
+}
+#cvpfLI2_it {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_131 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 43px;
+	top: 404px;
+	overflow: visible;
+}
+#cvpfLI2_iv {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_132 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 82px;
+	top: 404px;
+	overflow: visible;
+}
+#cvpfLI2_ix {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_133 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 121px;
+	top: 404px;
+	overflow: visible;
+}
+#cvpfLI2_iz {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_134 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 160px;
+	top: 404px;
+	overflow: visible;
+}
+#cvpfLI2_i {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_135 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 199px;
+	top: 404px;
+	overflow: visible;
+}
+#cvpfLI2_ja {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_136 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 238px;
+	top: 404px;
+	overflow: visible;
+}
+#cvpfLI2_jb {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_137 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 277px;
+	top: 404px;
+	overflow: visible;
+}
+#cvpfLI2_jc {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_138 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 316px;
+	top: 404px;
+	overflow: visible;
+}
+#cvpfLI2_jd {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_139 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 355px;
+	top: 404px;
+	overflow: visible;
+}
+#cvpfLI2_je {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_140 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 394px;
+	top: 404px;
+	overflow: visible;
+}
+#cvpfLI2_jf {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_141 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 433px;
+	top: 404px;
+	overflow: visible;
+}
+#cvpfLI2_jg {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Repetio_de_grade_1_142 {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 472px;
+	top: 404px;
+	overflow: visible;
+}
+#cvpfLI2_jh {
+	position: absolute;
+	width: 33px;
+	height: 35px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}

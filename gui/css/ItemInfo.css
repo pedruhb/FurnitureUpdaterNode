@@ -1,0 +1,258 @@
+.mediaViewInfo {
+	--web-view-name: ItemInfo;
+	--web-view-id: ItemInfo;
+	--web-scale-on-resize: true;
+	--web-enable-deep-linking: true;
+}
+:root {
+	--web-view-ids: ItemInfo;
+}
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	border: none;
+}
+#ItemInfo {
+	position: absolute;
+	width: 226px;
+	height: 184px;
+	overflow: hidden;
+	--web-view-name: ItemInfo;
+	--web-view-id: ItemInfo;
+	--web-scale-on-resize: true;
+	--web-enable-deep-linking: true;
+}
+#Background {
+	fill: rgba(255,255,255,1);
+	stroke: rgba(112,112,112,0.302);
+	stroke-width: 1px;
+	stroke-linejoin: miter;
+	stroke-linecap: butt;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Background {
+	/* box-shadow: inset 0 0 1em gold, 0 0 1em red; */
+	/* filter: drop-shadow(0px 3px 14px rgba(0, 0, 0, 0.161)); */
+	box-shadow: inset 0 0 1em black, 0 0 0.5em #0000009e;
+	position: absolute;
+	overflow: visible;
+	width: 205px;
+	height: 160px;
+	left: 10px;
+	top: 8px;
+	border-radius: 10px;
+}
+#BarraSuperior {
+	position: absolute;
+	width: 203px;
+	height: 19px;
+	left: 11px;
+	top: 8px;
+	overflow: visible;
+}
+#FundoBarra {
+	fill: rgba(243,243,243,1);
+}
+.FundoBarra {
+	position: absolute;
+	overflow: visible;
+	width: 203px;
+	height: 19px;
+	left: 0px;
+	top: 0px;
+}
+#Fechar {
+	position: absolute;
+	width: 9px;
+	height: 9px;
+	left: 185.163px;
+	top: 5.5px;
+	overflow: visible;
+}
+#Linha_1 {
+	fill: transparent;
+	stroke: rgba(112,112,112,1);
+	stroke-width: 1px;
+	stroke-linejoin: miter;
+	stroke-linecap: butt;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Linha_1 {
+	overflow: visible;
+	position: absolute;
+	width: 9.707px;
+	height: 9.707px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Linha_2 {
+	fill: transparent;
+	stroke: rgba(112,112,112,1);
+	stroke-width: 1px;
+	stroke-linejoin: miter;
+	stroke-linecap: butt;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Linha_2 {
+	overflow: visible;
+	position: absolute;
+	width: 9.707px;
+	height: 9.707px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Minimizar {
+	fill: transparent;
+	stroke: rgba(112,112,112,1);
+	stroke-width: 1px;
+	stroke-linejoin: miter;
+	stroke-linecap: butt;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Minimizar {
+	overflow: visible;
+	position: absolute;
+	width: 12px;
+	height: 1px;
+	left: 166.163px;
+	top: 10.5px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Item {
+	position: absolute;
+	width: 45px;
+	height: 45px;
+	left: 91px;
+	top: 43px;
+	overflow: visible;
+}
+#Retngulo_17 {
+	fill: rgba(255,255,255,1);
+	stroke: rgba(112,112,112,1);
+	stroke-width: 1px;
+	stroke-linejoin: miter;
+	stroke-linecap: butt;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Retngulo_17 {
+	position: absolute;
+	overflow: visible;
+	width: 45px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+}
+#vwave_c21_sunsetbg_icon {
+	position: absolute;
+	width: 18px;
+	height: 30px;
+	left: 14px;
+	top: 8px;
+	overflow: visible;
+}
+#vwaaaaaave_c21_sunsetbg {
+	left: 47px;
+	top: 92px;
+	position: absolute;
+	overflow: visible;
+	width: 133px;
+	white-space: nowrap;
+	text-align: center;
+	font-family: Montserrat;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 10px;
+	color: rgba(112,112,112,1);
+}
+#Name_fewkjfjikefjn {
+	left: 65px;
+	top: 105px;
+	position: absolute;
+	overflow: visible;
+	width: 97px;
+	white-space: nowrap;
+	text-align: center;
+	font-family: Montserrat;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 10px;
+	color: rgba(112,112,112,1);
+}
+#Desc_aaaaaaa {
+	left: 78px;
+	top: 116px;
+	position: absolute;
+	overflow: visible;
+	width: 71px;
+	white-space: nowrap;
+	text-align: center;
+	font-family: Montserrat;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 10px;
+	color: rgba(112,112,112,1);
+}
+#X {
+	left: 94px;
+	top: 128px;
+	position: absolute;
+	overflow: visible;
+	width: 9px;
+	white-space: nowrap;
+	text-align: center;
+	font-family: Montserrat;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 10px;
+	color: rgba(112,112,112,1);
+}
+#Y {
+	left: 123px;
+	top: 128px;
+	position: absolute;
+	overflow: visible;
+	width: 9px;
+	white-space: nowrap;
+	text-align: center;
+	font-family: Montserrat;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 10px;
+	color: rgba(112,112,112,1);
+}
+#Item_Info {
+	left: 90px;
+	top: 11px;
+	position: absolute;
+	overflow: visible;
+	width: 47px;
+	white-space: nowrap;
+	text-align: center;
+	font-family: Montserrat;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 10px;
+	color: rgba(112,112,112,1);
+}
+#Type_FLOOR {
+	left: 81px;
+	top: 145px;
+	position: absolute;
+	overflow: visible;
+	width: 65px;
+	white-space: nowrap;
+	text-align: center;
+	font-family: Montserrat;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 10px;
+	color: rgba(112,112,112,1);
+}

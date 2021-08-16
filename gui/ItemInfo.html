@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Item Info</title>
+	<link rel="stylesheet" type="text/css" id="applicationStylesheet" href="css/ItemInfo.css" />
+	<script>
+		const electron = require('@electron/remote');
+		const { ipcRenderer } = require('electron');
+
+		function closeApp() {
+			electron.getCurrentWindow().hide();
+		}
+
+		ipcRenderer.on('loadItems', function (evt, item) {
+			document.title = item.classname + "'s info";
+			if (item.x == null) {
+				document.getElementById("classname").innerText = item.classname;
+				document.getElementById("name").innerText = "Name: " + item.name;
+				document.getElementById("desc").innerText = "Desc: " + item.description;
+				document.getElementById("vwave_c21_sunsetbg_icon").src = "https://images.habbo.com/dcr/hof_furni/" + item.revision + "/" + item.classname.replace("*", "_") + "_icon.png";
+				document.getElementById("tamanho").style.display = "none";
+			} else {
+				document.getElementById("x").innerText = "X: " + item.x;
+				document.getElementById("y").innerText = "Y: " + item.y;
+				document.getElementById("classname").innerText = item.classname;
+				document.getElementById("name").innerText = "Name: " + item.name;
+				document.getElementById("desc").innerText = "Desc: " + item.description;
+				document.getElementById("vwave_c21_sunsetbg_icon").src = "https://images.habbo.com/dcr/hof_furni/" + item.revision + "/" + item.classname.replace("*", "_") + "_icon.png";
+				document.getElementById("tamanho").style.display = "";
+			}
+		});
+
+	</script>
+	<style>
+		#vwave_c21_sunsetbg_icon {
+			position: absolute;
+			width: auto;
+			height: auto;
+			left: 11px;
+			top: 8px;
+			overflow: visible;
+		}
+
+		.telosviadinho {
+			left: 50%;
+			transform: translateX(-50%);
+			top: 116px;
+			position: absolute;
+			overflow: visible;
+			display: flex;
+			width: 71px;
+			align-items: center;
+			justify-content: center;
+			white-space: nowrap;
+			text-align: center;
+			font-family: Montserrat;
+			font-style: normal;
+			font-weight: normal;
+			font-size: 10px;
+			color: rgba(112, 112, 112, 1);
+		}
+
+		#Desc_aaaaaaa {
+			left: 50%;
+			transform: translateX(-50%);
+			top: 116px;
+			position: absolute;
+			overflow: visible;
+			display: flex;
+			width: 71px;
+			align-items: center;
+			justify-content: center;
+			white-space: nowrap;
+			text-align: center;
+			font-family: Montserrat;
+			font-style: normal;
+			font-weight: normal;
+			font-size: 10px;
+			color: rgba(112, 112, 112, 1);
+		}
+
+
+		#vwaaaaaave_c21_sunsetbg {
+			left: 50%;
+			transform: translateX(-50%);
+			top: 92px;
+			position: absolute;
+			overflow: visible;
+			display: flex;
+			width: 71px;
+			align-items: center;
+			justify-content: center;
+			white-space: nowrap;
+			text-align: center;
+			font-family: Montserrat;
+			font-style: normal;
+			font-weight: normal;
+			font-size: 10px;
+			color: rgba(112, 112, 112, 1);
+		}
+	</style>
+</head>
+
+<body>
+	<div id="ItemInfo">
+		<svg class="Background">
+			<rect id="Background" rx="4" ry="4" x="0" y="0" width="205" height="160">
+			</rect>
+		</svg>
+		<div id="BarraSuperior">
+			<svg class="FundoBarra" style="-webkit-app-region: drag">
+				<rect id="FundoBarra" rx="3" ry="3" x="0" y="0" width="203" height="19">
+				</rect>
+			</svg>
+			<div id="Fechar" style="cursor: pointer;-webkit-app-region: no-drag;" onclick="closeApp()">
+				<svg class="Linha_1" viewBox="0 0 9 9">
+					<path id="Linha_1" d="M 0 0 L 9 9">
+					</path>
+				</svg>
+				<svg class="Linha_2" viewBox="0 0 9 9">
+					<path id="Linha_2" d="M 9 0 L 0 9">
+					</path>
+				</svg>
+			</div>
+		</div>
+		<div id="Item">
+			<svg class="Retngulo_17">
+				<rect id="Retngulo_17" rx="10" ry="10" x="0" y="0" width="45" height="45">
+				</rect>
+			</svg>
+			<img id="vwave_c21_sunsetbg_icon" src="">
+		</div>
+		<div id="vwaaaaaave_c21_sunsetbg" class="">
+			<span id="classname">...</span>
+		</div>
+		<div id="Name_fewkjfjikefjn" class="">
+			<span id="name">Name: ...</span>
+		</div>
+		<div id="Desc_aaaaaaa" class="">
+			<span id="desc">Desc: ....</span>
+		</div>
+		<div id="tamanho">
+			<div id="X">
+				<span id="x">X: ...</span>
+			</div>
+			<div id="Y">
+				<span id="y">Y: ...</span>
+			</div>
+		</div>
+		<div id="Item_Info">
+			<span>Item Info</span>
+		</div>
+	</div>
+</body>
+
+</html>

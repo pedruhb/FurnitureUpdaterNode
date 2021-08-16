@@ -1,0 +1,26 @@
+{
+  "name": "furnitureupdaternode",
+  "version": "1.0.0",
+  "description": "Update your furnis",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "electron index.js",
+    "build": "electron-builder --win"
+  },
+  "author": "PHB",
+  "license": "ISC",
+  "dependencies": {
+    "@electron/remote": "^1.2.1",
+    "axios": "^0.21.1",
+    "concat-stream": "^2.0.0",
+    "electron": "^13.1.8",
+    "fs": "^0.0.1-security",
+    "https": "^1.0.0",
+    "path": "^0.12.7",
+    "xml2js": "^0.4.23"
+  },
+  "devDependencies": {
+    "electron-rebuild": "^2.3.5"
+  }
+}

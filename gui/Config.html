@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html style="overflow: hidden;">
+
+<head>
+	<meta charset="utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>PHB Furniture Updater</title>
+	<link rel="stylesheet" type="text/css" id="applicationStylesheet" href="css/gui.css" />
+	<script>var pageName = "Config";</script>
+	<script src="js/system.js"></script>
+
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/css/bootstrap.min.css" rel="stylesheet"
+		integrity="sha384-KyZXEAg3QhqLMpG8r+8fhAXLRk2vvoC2f3B09zVXn8CA5QIVfZOJ3BCsw2P0p/We" crossorigin="anonymous">
+
+
+	<style>
+		body {
+			background-color: #fff0;
+		}
+
+		* {
+			-webkit-user-select: none;
+			-khtml-user-select: none;
+			-moz-user-select: -moz-none;
+			-o-user-select: none;
+			user-select: none;
+			-webkit-user-drag: none;
+			-khtml-user-drag: none;
+			-moz-user-drag: none;
+			-o-user-drag: none;
+		}
+
+		.Retngulo_17 {
+			position: absolute;
+			overflow: visible;
+			width: 664px;
+			height: 449px;
+			left: 11px;
+			top: 101px;
+		}
+
+		#Retngulo_17 {
+			fill: rgba(243, 243, 243, 1);
+		}
+
+		#RetanguloConfig {
+			fill: rgb(243 243 243);
+			stroke: rgba(112, 112, 112, 1);
+		}
+
+		#RetanguloHome {
+			fill: rgb(255 255 255);
+		}
+
+		.nav-justified .nav-item,
+		.nav-justified>.nav-link {
+			flex-basis: 0;
+			flex-grow: 1;
+			text-align: center;
+			color: #737373;
+			margin: 0px 10px;
+			background-color: #e9ecef;
+		}
+
+		.nav-pills .nav-link.active,
+		.nav-pills .show>.nav-link {
+			color: #fff;
+			background-color: #b1b1b1;
+		}
+	</style>
+
+	<script>
+		function menu(selecao) {
+			switch (selecao) {
+				case "url":
+					document.getElementById("urlMenu").classList.add("active");
+					document.getElementById("mysqlMenu").classList.remove("active");
+					document.getElementById("pathMenu").classList.remove("active");
+					document.getElementById("mysqlSettings").style.display = "none";
+					document.getElementById("urlSettings").style.display = "";
+					document.getElementById("pathSettings").style.display = "none";
+					break;
+
+				case "path":
+					document.getElementById("urlMenu").classList.remove("active");
+					document.getElementById("mysqlMenu").classList.remove("active");
+					document.getElementById("pathMenu").classList.add("active");
+					document.getElementById("mysqlSettings").style.display = "none";
+					document.getElementById("urlSettings").style.display = "none";
+					document.getElementById("pathSettings").style.display = "";
+					break;
+
+				case "mysql":
+					document.getElementById("urlMenu").classList.remove("active");
+					document.getElementById("mysqlMenu").classList.add("active");
+					document.getElementById("pathMenu").classList.remove("active");
+					document.getElementById("mysqlSettings").style.display = "";
+					document.getElementById("urlSettings").style.display = "none";
+					document.getElementById("pathSettings").style.display = "none";
+					break;
+			}
+		}
+	</script>
+
+</head>
+
+<body>
+	<div id="Principal">
+		<svg class="Background">
+			<rect id="Background" rx="4" ry="4" x="0" y="0" width="666" height="602">
+			</rect>
+		</svg>
+		<svg class="Caminho_5" viewBox="0 0 664 421">
+			<path id="Caminho_5" d="M 0 0 L 664 0 L 664 421 L 0 421 L 0 264.891845703125 L 0 0 Z">
+			</path>
+		</svg>
+
+	</div>
+
+
+	<div id="Footer">
+		<svg class="Background_q">
+			<rect id="Background_q" rx="0" ry="0" x="0" y="0" width="666" height="21">
+			</rect>
+		</svg>
+		<div id="v10">
+			<span>v1.0</span>
+		</div>
+		<div id="Loading_furnidataxml_from_http">
+			<span id="actionSpanId"></span>
+		</div>
+	</div>
+	<div id="AddItemsBottom">
+		<svg class="Retngulo_13">
+			<rect id="Retngulo_13" rx="0" ry="0" x="0" y="0" width="664" height="72">
+			</rect>
+		</svg>
+
+		<div id="AddItemsButton" style="cursor: pointer;" onclick="saveSettings()">
+			<svg class="Retngulo_14" style="top: 14px;">
+				<rect id="Retngulo_14" rx="16.5" ry="16.5" x="0" y="0" width="184" height="33">
+				</rect>
+			</svg>
+			<div id="ADD_ITEMS" style="top: 17px;left: 20px;">
+				<span>SAVE SETTINGS</span>
+			</div>
+		</div>
+
+	</div>
+	<div id="BarraSuperior">
+		<svg class="Background_" viewBox="0 0 664 88">
+			<path id="Background_"
+				d="M 3.987987995147705 0 L 660.011962890625 0 C 662.2145385742188 0 664 1.790860891342163 664 4 L 664 88 L 0 88 L 0 4 C 0 1.790860891342163 1.785482883453369 0 3.987987995147705 0 Z">
+			</path>
+		</svg>
+		<svg class="FundoBarra" style="-webkit-app-region: drag">
+			<rect id="FundoBarra" rx="3" ry="3" x="0" y="0" width="664" height="19">
+			</rect>
+		</svg>
+		<div id="PHB_FURNITURE_UPDATER">
+			<span>PHB FURNITURE UPDATER</span>
+		</div>
+		<div id="Fechar" style="cursor: pointer;-webkit-app-region: no-drag;" onclick="closeApp()">
+			<svg class="Linha_1" viewBox="0 0 9 9">
+				<path id="Linha_1" d="M 0 0 L 9 9">
+				</path>
+			</svg>
+			<svg class="Linha_2" viewBox="0 0 9 9">
+				<path id="Linha_2" d="M 9 0 L 0 9">
+				</path>
+			</svg>
+		</div>
+		<svg class="Minimizar" viewBox="0 0 12 1" style="cursor: pointer;-webkit-app-region: no-drag;"
+			onclick="minimizeApp()">
+			<path id="Minimizar" d="M 12 0 L 0 0">
+			</path>
+		</svg>
+
+		<div id="HomeButton" style="cursor: pointer;" onclick="menuHome()">
+			<svg class="RetanguloHome" viewBox="0 0 95.125 36">
+				<path id="RetanguloHome"
+					d="M 3.446567535400391 0 L 91.67869567871094 0 C 93.58217620849609 0 95.12526702880859 6.715728759765625 95.12526702880859 15 L 95.12526702880859 21 C 95.12526702880859 29.28427124023438 93.58217620849609 36 91.67869567871094 36 L 3.446567535400391 36 C 1.543080806732178 36 0 29.28427124023438 0 21 L 0 15 C 0 6.715728759765625 1.543080806732178 0 3.446567535400391 0 Z">
+				</path>
+			</svg>
+			<div id="HomeButtonText">
+				<span>HOME</span>
+			</div>
+		</div>
+
+		<div id="AboutButton" style="cursor: pointer;" onclick="menuAbout()">
+			<svg class="RetanguloAbout" viewBox="0 0 95.125 36">
+				<path id="RetanguloAbout"
+					d="M 3.446567535400391 0 L 91.67869567871094 0 C 93.58217620849609 0 95.12526702880859 6.715728759765625 95.12526702880859 15 L 95.12526702880859 21 C 95.12526702880859 29.28427124023438 93.58217620849609 36 91.67869567871094 36 L 3.446567535400391 36 C 1.543080806732178 36 0 29.28427124023438 0 21 L 0 15 C 0 6.715728759765625 1.543080806732178 0 3.446567535400391 0 Z">
+				</path>
+			</svg>
+			<div id="AboutButtonText">
+				<span>ABOUT</span>
+			</div>
+		</div>
+
+		<div id="ConfigButton">
+			<svg class="RetanguloConfig" viewBox="0 0 95.125 36">
+				<path id="RetanguloConfig"
+					d="M 3.446567535400391 0 L 91.67869567871094 0 C 93.58217620849609 0 95.12526702880859 6.715728759765625 95.12526702880859 15 L 95.12526702880859 21 C 95.12526702880859 29.28427124023438 93.58217620849609 36 91.67869567871094 36 L 3.446567535400391 36 C 1.543080806732178 36 0 29.28427124023438 0 21 L 0 15 C 0 6.715728759765625 1.543080806732178 0 3.446567535400391 0 Z">
+				</path>
+			</svg>
+			<div id="ConfigButtonText">
+				<span>CONFIG</span>
+			</div>
+		</div>
+	</div>
+
+	<div id="content" style="z-index: 1;top: 120px;position: absolute;left: 41px;">
+
+		<nav class="nav nav-pills nav-justified">
+			<a id="urlMenu" class="nav-item nav-link active" href="#" onclick="menu('url')">URL Settings</a>
+			<a id="pathMenu" class="nav-item nav-link" href="#" onclick="menu('path')">Path Settings</a>
+			<a id="mysqlMenu" class="nav-item nav-link" href="#" onclick="menu('mysql')">MySQL Settings</a>
+		</nav>
+		<br>
+		<div id="urlSettings">
+			<div class="input-group mb-3" style="width: 600px;">
+				<div class="input-group-prepend">
+					<span class="input-group-text" id="inputGroup-sizing-default">Furnidata.json</span>
+				</div>
+				<input type="text" class="form-control" aria-label="Default" id="furnidataUrl"
+					aria-describedby="inputGroup-sizing-default">
+			</div>
+
+			<div class="input-group mb-3" style="width: 600px;">
+				<div class="input-group-prepend">
+					<span class="input-group-text" id="inputGroup-sizing-default">Furniture SWF</span>
+				</div>
+				<input type="text" class="form-control" aria-label="Default" id="furnitureUrl"
+					aria-describedby="inputGroup-sizing-default">
+			</div>
+
+			<div class="input-group mb-3" style="width: 600px;">
+				<div class="input-group-prepend">
+					<span class="input-group-text" id="inputGroup-sizing-default">Furniture Icon</span>
+				</div>
+				<input type="text" class="form-control" aria-label="Default" id="furnitureIconUrl"
+					aria-describedby="inputGroup-sizing-default">
+			</div>
+		</div>
+		<div id="mysqlSettings" style="display:none">
+
+			<div style="display: flex;aling-items: center;justify-content: space-between;">
+				<div class="input-group mb-3" style="width: 400px;padding-right: 10px;">
+					<div class="input-group-prepend">
+						<span class="input-group-text" id="inputGroup-sizing-default">Hostname</span>
+					</div>
+					<input type="text" class="form-control" aria-label="Default" id="mysqlHost"
+						aria-describedby="inputGroup-sizing-default">
+				</div>
+
+				<div class="input-group mb-3" style="width: 200px;">
+					<div class="input-group-prepend">
+						<span class="input-group-text" id="inputGroup-sizing-default">Port</span>
+					</div>
+					<input type="text" class="form-control" aria-label="Default" id="mysqlPort"
+						aria-describedby="inputGroup-sizing-default">
+				</div>
+			</div>
+			<div class="input-group mb-3" style="width: 600px;">
+				<div class="input-group-prepend">
+					<span class="input-group-text" id="inputGroup-sizing-default">Username</span>
+				</div>
+				<input type="text" class="form-control" aria-label="Default" id="mysqlUser"
+					aria-describedby="inputGroup-sizing-default">
+			</div>
+
+			<div class="input-group mb-3" style="width: 600px;">
+				<div class="input-group-prepend">
+					<span class="input-group-text" id="inputGroup-sizing-default">Password</span>
+				</div>
+				<input type="text" class="form-control" aria-label="Default" id='mysqlPassword'
+					aria-describedby="inputGroup-sizing-default">
+			</div>
+
+			<div class="input-group mb-3" style="width: 600px;">
+				<div class="input-group-prepend">
+					<span class="input-group-text" id="inputGroup-sizing-default">Database Name</span>
+				</div>
+				<input type="text" class="form-control" aria-label="Default" id="mysqlDatabase"
+					aria-describedby="inputGroup-sizing-default">
+			</div>
+
+
+			<div class="input-group mb-3" style="width: 600px;">
+				<div class="input-group-prepend">
+					<span class="input-group-text" id="inputGroup-sizing-default">Furniture Query</span>
+				</div>
+				<input type="text" class="form-control" aria-label="Default" id="mysqlFurnitureQuery"
+					aria-describedby="inputGroup-sizing-default">
+			</div>
+
+			<div class="input-group mb-3" style="width: 600px;">
+				<div class="input-group-prepend">
+					<span class="input-group-text" id="inputGroup-sizing-default">Item Query</span>
+				</div>
+				<input type="text" class="form-control" aria-label="Default" id="mysqlItemQuery"
+					aria-describedby="inputGroup-sizing-default">
+			</div>
+
+			<div class="input-group mb-3" style="width: 600px;">
+				<div class="input-group-prepend">
+					<span class="input-group-text" id="inputGroup-sizing-default">Page Query</span>
+				</div>
+				<input type="text" class="form-control" aria-label="Default" id="mysqlPageQuery"
+					aria-describedby="inputGroup-sizing-default">
+			</div>
+		</div>
+
+		<div id="pathSettings" style="display:none">
+			<div class="input-group mb-3" style="width: 600px;">
+				<div class="input-group-prepend">
+					<span class="input-group-text" id="inputGroup-sizing-default">Save SWF Path</span>
+				</div>
+				<input type="text" class="form-control" aria-label="Default" id="swfPath"
+					aria-describedby="inputGroup-sizing-default">
+			</div>
+
+			<div class="input-group mb-3" style="width: 600px;">
+				<div class="input-group-prepend">
+					<span class="input-group-text" id="inputGroup-sizing-default">Save Icon Path</span>
+				</div>
+				<input type="text" class="form-control" aria-label="Default" id="iconPath"
+					aria-describedby="inputGroup-sizing-default">
+			</div>
+
+			<div class="input-group mb-3" style="width: 600px;">
+				<div class="input-group-prepend">
+					<span class="input-group-text" id="inputGroup-sizing-default">Furnidata.xml Path</span>
+				</div>
+				<input type="text" class="form-control" aria-label="Default" id="furnidataPath"
+					aria-describedby="inputGroup-sizing-default">
+			</div>
+		</div>
+
+	</div>
+
+	<div id="Grade">
+		<svg class="Retngulo_17">
+			<rect id="Retngulo_17" rx="0" ry="0" x="0" y="0" width="664" height="449">
+			</rect>
+		</svg>
+	</div>
+
+</body>
+
+</html>
