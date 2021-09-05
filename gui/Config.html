@@ -244,49 +244,52 @@
 					aria-describedby="inputGroup-sizing-default">
 			</div>
 		</div>
+
 		<div id="mysqlSettings" style="display:none">
 
 			<div style="display: flex;aling-items: center;justify-content: space-between;">
-				<div class="input-group mb-3" style="width: 400px;padding-right: 10px;">
+				<div class="input-group mb-3" style="width: 230px;/* padding-right: 6px; */">
 					<div class="input-group-prepend">
-						<span class="input-group-text" id="inputGroup-sizing-default">Hostname</span>
+						<span class="input-group-text" id="inputGroup-sizing-default">Host</span>
 					</div>
 					<input type="text" class="form-control" aria-label="Default" id="mysqlHost"
 						aria-describedby="inputGroup-sizing-default">
 				</div>
-
-				<div class="input-group mb-3" style="width: 200px;">
+				<div class="input-group mb-3" style="width: 120px;">
 					<div class="input-group-prepend">
 						<span class="input-group-text" id="inputGroup-sizing-default">Port</span>
 					</div>
 					<input type="text" class="form-control" aria-label="Default" id="mysqlPort"
 						aria-describedby="inputGroup-sizing-default">
 				</div>
-			</div>
-			<div class="input-group mb-3" style="width: 600px;">
-				<div class="input-group-prepend">
-					<span class="input-group-text" id="inputGroup-sizing-default">Username</span>
+
+
+				<div class="input-group mb-3" style="width: 214px;/* padding-right: 6px; */">
+					<div class="input-group-prepend">
+						<span class="input-group-text" id="inputGroup-sizing-default">DB Name</span>
+					</div>
+					<input type="text" class="form-control" aria-label="Default" id="mysqlDatabase"
+						aria-describedby="inputGroup-sizing-default">
 				</div>
-				<input type="text" class="form-control" aria-label="Default" id="mysqlUser"
-					aria-describedby="inputGroup-sizing-default">
+
 			</div>
 
-			<div class="input-group mb-3" style="width: 600px;">
-				<div class="input-group-prepend">
-					<span class="input-group-text" id="inputGroup-sizing-default">Password</span>
+			<div style="display: flex;aling-items: center;justify-content: space-between;">
+				<div class="input-group mb-3" style="width: 300px;    padding-right: 10px;">
+					<div class="input-group-prepend">
+						<span class="input-group-text" id="inputGroup-sizing-default">Username</span>
+					</div>
+					<input type="text" class="form-control" aria-label="Default" id="mysqlUser"
+						aria-describedby="inputGroup-sizing-default">
 				</div>
-				<input type="text" class="form-control" aria-label="Default" id='mysqlPassword'
-					aria-describedby="inputGroup-sizing-default">
-			</div>
-
-			<div class="input-group mb-3" style="width: 600px;">
-				<div class="input-group-prepend">
-					<span class="input-group-text" id="inputGroup-sizing-default">Database Name</span>
+				<div class="input-group mb-3" style="width: 300px;">
+					<div class="input-group-prepend">
+						<span class="input-group-text" id="inputGroup-sizing-default">Password</span>
+					</div>
+					<input type="text" class="form-control" aria-label="Default" id="mysqlPassword"
+						aria-describedby="inputGroup-sizing-default">
 				</div>
-				<input type="text" class="form-control" aria-label="Default" id="mysqlDatabase"
-					aria-describedby="inputGroup-sizing-default">
 			</div>
-
 
 			<div class="input-group mb-3" style="width: 600px;">
 				<div class="input-group-prepend">
@@ -311,7 +314,17 @@
 				<input type="text" class="form-control" aria-label="Default" id="mysqlPageQuery"
 					aria-describedby="inputGroup-sizing-default">
 			</div>
+
+			<div class="input-group mb-3" style="width: 600px;">
+				<div class="input-group-prepend">
+					<span class="input-group-text" id="inputGroup-sizing-default">Update Id Query</span>
+				</div>
+				<input type="text" class="form-control" aria-label="Default" id="mysqlUpdateIdQuery"
+					aria-describedby="inputGroup-sizing-default">
+			</div>
+
 		</div>
+
 
 		<div id="pathSettings" style="display:none">
 			<div class="input-group mb-3" style="width: 600px;">

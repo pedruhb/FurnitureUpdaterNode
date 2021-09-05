@@ -13,10 +13,13 @@
   "dependencies": {
     "@electron/remote": "^1.2.1",
     "axios": "^0.21.1",
+    "cheerio": "^1.0.0-rc.10",
     "concat-stream": "^2.0.0",
     "electron": "^13.1.8",
+    "fast-xml-parser": "^3.19.0",
     "fs": "^0.0.1-security",
     "https": "^1.0.0",
+    "mysql": "^2.18.1",
     "path": "^0.12.7",
     "xml2js": "^0.4.23"
   },

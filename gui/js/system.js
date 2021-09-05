@@ -1,6 +1,6 @@
 const electron = require('@electron/remote');
 const { ipcRenderer } = require('electron');
-var settings;
+var settings, atualFurniline;
 
 function menuConfig() {
     location.href = "Config.html";
@@ -23,18 +23,19 @@ function minimizeApp() {
 }
 
 function addItems() {
-    ipcRenderer.send("addItems");
+    ipcRenderer.send("addItems", atualFurniline);
 }
 
 function openItems(furniline) {
     document.getElementById("AddItemsBottom").style.display = "";
     console.log("OPEN " + furniline);
     ipcRenderer.send("getItemsByFurniline", furniline);
+    atualFurniline = furniline
 }
 
-function addItemToList(classname, revision) {
+function addItemToList(classname, revision, iconUrl) {
     document.getElementById('boxItems').insertAdjacentHTML('beforeend', '<div class="col-1 itemFurni" title="' + classname + '" style="cursor: pointer" onclick="openItemInfo(\'' + classname + '\')">' +
-        '<img src="https://images.habbo.com/dcr/hof_furni/' + revision + "/" + classname.replace("*", "_") + '_icon.png">' +
+        '<img src="' + iconUrl.replace("%revision%", revision).replace("%classname%", classname).replace("*", "_") + '">' +
         '</div>');
 }
 
@@ -54,6 +55,7 @@ function saveSettings() {
     mysqlSettings.furniQuery = document.getElementById("mysqlFurnitureQuery").value;
     mysqlSettings.itemQuery = document.getElementById("mysqlItemQuery").value;
     mysqlSettings.pageQuery = document.getElementById("mysqlPageQuery").value;
+    mysqlSettings.updateIdQuery = document.getElementById("mysqlUpdateIdQuery").value;
     pathSettings.swf = document.getElementById("swfPath").value;
     pathSettings.icon = document.getElementById("iconPath").value;
     pathSettings.furnidata = document.getElementById("furnidataPath").value;
@@ -64,12 +66,12 @@ function saveSettings() {
 }
 
 /* IPC Renderer */
-ipcRenderer.on('loadItems', function (evt, message) {
+ipcRenderer.on('loadItems', function (evt, message, iconUrl) {
     document.getElementById('boxItems').innerHTML = "";
     for (i = 0; message.roomItems.length > i; i++)
-        addItemToList(message.roomItems[i].classname, message.roomItems[i].revision);
+        addItemToList(message.roomItems[i].classname, message.roomItems[i].revision, iconUrl);
     for (i = 0; message.wallItems.length > i; i++)
-        addItemToList(message.wallItems[i].classname, message.wallItems[i].revision);
+        addItemToList(message.wallItems[i].classname, message.wallItems[i].revision, iconUrl);
     document.getElementById("floorItemsString").innerText = "Floor Items: " + message.roomItems.length;
     document.getElementById("wallitemsString").innerText = "Wall Items: " + message.wallItems.length;
     document.getElementById("totalItemsString").innerText = "Total Items: " + (message.wallItems.length + message.roomItems.length);
@@ -85,7 +87,6 @@ ipcRenderer.on("setStatus", function (evt, status) {
 });
 
 ipcRenderer.on("setSettings", function (evt, rsettings) {
-    console.log("set");
     settings = rsettings;
     if (pageName == "Config") {
         document.getElementById("mysqlHost").value = settings.mysqlSettings.hostname;
@@ -96,6 +97,7 @@ ipcRenderer.on("setSettings", function (evt, rsettings) {
         document.getElementById("mysqlFurnitureQuery").value = settings.mysqlSettings.furniQuery;
         document.getElementById("mysqlItemQuery").value = settings.mysqlSettings.itemQuery;
         document.getElementById("mysqlPageQuery").value = settings.mysqlSettings.pageQuery;
+        document.getElementById("mysqlUpdateIdQuery").value = settings.mysqlSettings.updateIdQuery;
         /* Path Settings */
         document.getElementById("swfPath").value = settings.pathSettings.swf;
         document.getElementById("iconPath").value = settings.pathSettings.icon;
@@ -108,7 +110,7 @@ ipcRenderer.on("setSettings", function (evt, rsettings) {
 });
 
 ipcRenderer.on("addFurnilineMenu", function (evt, furniline) {
-    if (furniline.length == 0) itemName = "SEM NOME"; else itemName = furniline;
+    if (furniline == null || furniline.length == 0) itemName = "SEM NOME"; else itemName = furniline;
     var novoitem = '<div class="row"><div class="col" style="overflow: hidden; cursor:pointer" onclick="openItems(\'' + furniline + '\')">' +
         '    <div id="furnilineItem">' +
         '        <svg class="Retngulo_16" style="margin-left: -7px;margin-top: 2px;">' +

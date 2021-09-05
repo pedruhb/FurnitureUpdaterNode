@@ -15,13 +15,13 @@
 			electron.getCurrentWindow().hide();
 		}
 
-		ipcRenderer.on('loadItems', function (evt, item) {
+		ipcRenderer.on('loadItems', function (evt, item, iconUrl) {
 			document.title = item.classname + "'s info";
 			if (item.x == null) {
 				document.getElementById("classname").innerText = item.classname;
 				document.getElementById("name").innerText = "Name: " + item.name;
 				document.getElementById("desc").innerText = "Desc: " + item.description;
-				document.getElementById("vwave_c21_sunsetbg_icon").src = "https://images.habbo.com/dcr/hof_furni/" + item.revision + "/" + item.classname.replace("*", "_") + "_icon.png";
+				document.getElementById("vwave_c21_sunsetbg_icon").src = iconUrl.replace("%revision%", item.revision).replace("%classname%", item.classname).replace("*", "_");
 				document.getElementById("tamanho").style.display = "none";
 			} else {
 				document.getElementById("x").innerText = "X: " + item.x;
@@ -29,7 +29,7 @@
 				document.getElementById("classname").innerText = item.classname;
 				document.getElementById("name").innerText = "Name: " + item.name;
 				document.getElementById("desc").innerText = "Desc: " + item.description;
-				document.getElementById("vwave_c21_sunsetbg_icon").src = "https://images.habbo.com/dcr/hof_furni/" + item.revision + "/" + item.classname.replace("*", "_") + "_icon.png";
+				document.getElementById("vwave_c21_sunsetbg_icon").src = iconUrl.replace("%revision%", item.revision).replace("%classname%", item.classname).replace("*", "_");
 				document.getElementById("tamanho").style.display = "";
 			}
 		});

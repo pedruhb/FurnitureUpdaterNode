@@ -36,13 +36,15 @@
 
 		const electron = require('@electron/remote');
 		const { ipcRenderer } = require('electron');
+		var furnilineadd;
 
 		function closeApp() {
 			electron.getCurrentWindow().hide();
 		}
 
 		function startAdd() {
-			console.log("START!!");
+			console.log("Start add " + furnilineadd);
+			ipcRenderer.send("startAddItems", furnilineadd, document.getElementById('neworexisting').value, document.getElementById('selectPageAdd').value, document.getElementById('pageName').value, document.getElementById("parentPage").value);
 		}
 
 		function mudouAqui() {
@@ -57,6 +59,30 @@
 					break;
 			}
 		}
+
+		ipcRenderer.on("setname", function (e, furniline, totalfurnis) {
+			document.getElementById("name").innerText = `Adding ${furniline} Furnis`;
+			document.getElementById("totalfurnis").innerText = `Total: ${totalfurnis} furnis`;
+			furnilineadd = furniline;
+		});
+
+		ipcRenderer.on("addCatalogPage", function (e, results) {
+			var x = document.getElementById("selectPageAdd");
+			var y = document.getElementById("parentPage");
+			for (i = 0; i < results.length; i++) {
+				var option = document.createElement("option");
+				option.text = results[i]["caption"] + " - " + results[i]["id"];
+				option.value = results[i]["id"];
+				x.add(option);
+			}
+			for (i = 0; i < results.length; i++) {
+				var option = document.createElement("option");
+				option.text = results[i]["caption"] + " - " + results[i]["id"];
+				option.value = results[i]["id"];
+				y.add(option);
+			}
+		})
+
 	</script>
 </head>
 
@@ -92,10 +118,10 @@
 			</svg>
 		</div>
 		<div id="Adding_vaporwave_Furnis">
-			<span>Adding vaporwave Furnis</span>
+			<span id="name">Adding vaporwave Furnis</span>
 		</div>
 		<div id="Total_30_furnis">
-			<span>Total: 30 furnis</span>
+			<span id="totalfurnis">Total: 30 furnis</span>
 		</div>
 		<div id="New_or_existing_page">
 			<span>New or existing page?</span>
@@ -108,20 +134,18 @@
 			<div id="Select_Page">
 				<span>Select Page</span>
 			</div>
-			<select class="selectphb" style="top: 21px;left: -26px;" id="selectPage">
-				<option value='000000'>000000 - Mobílias Básicas</option>
+			<select class="selectphb" style="top: 21px;left: -26px;width: 150px;" id="selectPageAdd">
 			</select>
 		</div>
 		<div id="SelectPage_" style="display:none">
 			<div class="input-group input-group-sm mb-3" style="height: 10px;width: 230px;left: -50px;top: -17px;">
 				<span class="input-group-text" id="inputGroup-sizing-sm">Name</span>
-				<input type="text" class="form-control" aria-label="Sizing example input"
+				<input type="text" class="form-control" id="pageName" aria-label="Sizing example input"
 					aria-describedby="inputGroup-sizing-sm">
 			</div>
-			<center><select class="selectphb" style="top: 21px;left: 10px;position: unset;" id="neworexisting"
+			<center><select class="selectphb" style="top: 21px;left: 10px;position: unset;width: 150px;" id="parentPage"
 					onchange="mudouAqui()">
-					<option value="0">Select Parent Page</option>
-					<option value="2">0000 - 1010101</option>
+					<option value="-1">Select Parent Page</option>
 				</select></center>
 		</div>
 		<div style="cursor:pointer" onclick="startAdd()">

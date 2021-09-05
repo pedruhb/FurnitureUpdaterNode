@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Progress</title>
+	<link rel="stylesheet" type="text/css" id="applicationStylesheet" href="css/ItemInfo.css" />
+	<script>
+		const electron = require('@electron/remote');
+		const { ipcRenderer } = require('electron');
+
+		function closeApp() {
+			electron.getCurrentWindow().hide();
+		}
+
+		ipcRenderer.on('progress', function (evt, classname, revision, currentNumber, totalNumber, iconUrl) {
+			document.getElementById("classname").innerText = classname;
+			document.getElementById("desc").innerText = `${currentNumber}/${totalNumber}`;
+			document.getElementById("vwave_c21_sunsetbg_icon").src = iconUrl.replace("%revision%", revision).replace("%classname%", String(classname).replace("*", "_"));
+		});
+
+		ipcRenderer.on("finished", function () {
+			document.getElementsByClassName("process")[0].style.display = "none";
+			document.getElementsByClassName("finished")[0].style.display = "";
+		});
+
+	</script>
+	<style>
+		#vwave_c21_sunsetbg_icon {
+			position: absolute;
+			width: auto;
+			height: auto;
+			left: 11px;
+			top: 8px;
+			overflow: visible;
+		}
+
+		.telosviadinho {
+			left: 50%;
+			transform: translateX(-50%);
+			top: 116px;
+			position: absolute;
+			overflow: visible;
+			display: flex;
+			width: 71px;
+			align-items: center;
+			justify-content: center;
+			white-space: nowrap;
+			text-align: center;
+			font-family: Montserrat;
+			font-style: normal;
+			font-weight: normal;
+			font-size: 10px;
+			color: rgba(112, 112, 112, 1);
+		}
+
+		#Desc_aaaaaaa {
+			left: 50%;
+			transform: translateX(-50%);
+			top: 116px;
+			position: absolute;
+			overflow: visible;
+			display: flex;
+			width: 71px;
+			align-items: center;
+			justify-content: center;
+			white-space: nowrap;
+			text-align: center;
+			font-family: Montserrat;
+			font-style: normal;
+			font-weight: normal;
+			font-size: 10px;
+			color: rgba(112, 112, 112, 1);
+		}
+
+
+		#vwaaaaaave_c21_sunsetbg {
+			left: 50%;
+			transform: translateX(-50%);
+			top: 92px;
+			position: absolute;
+			overflow: visible;
+			display: flex;
+			width: 71px;
+			align-items: center;
+			justify-content: center;
+			white-space: nowrap;
+			text-align: center;
+			font-family: Montserrat;
+			font-style: normal;
+			font-weight: normal;
+			font-size: 10px;
+			color: rgba(112, 112, 112, 1);
+		}
+	</style>
+</head>
+
+<body>
+	<div id="ItemInfo" class="process">
+		<svg class="Background">
+			<rect id="Background" rx="4" ry="4" x="0" y="0" width="205" height="160">
+			</rect>
+		</svg>
+		<div id="BarraSuperior">
+			<svg class="FundoBarra" style="-webkit-app-region: drag">
+				<rect id="FundoBarra" rx="3" ry="3" x="0" y="0" width="203" height="19">
+				</rect>
+			</svg>
+			<div id="Fechar" style="cursor: pointer;-webkit-app-region: no-drag;" onclick="closeApp()">
+				<svg class="Linha_1" viewBox="0 0 9 9">
+					<path id="Linha_1" d="M 0 0 L 9 9">
+					</path>
+				</svg>
+				<svg class="Linha_2" viewBox="0 0 9 9">
+					<path id="Linha_2" d="M 9 0 L 0 9">
+					</path>
+				</svg>
+			</div>
+		</div>
+		<div id="Item">
+			<svg class="Retngulo_17">
+				<rect id="Retngulo_17" rx="10" ry="10" x="0" y="0" width="45" height="45">
+				</rect>
+			</svg>
+			<img id="vwave_c21_sunsetbg_icon" src="">
+		</div>
+		<div id="vwaaaaaave_c21_sunsetbg" class="">
+			<span id="classname">aaaa</span>
+		</div>
+		<div id="Name_fewkjfjikefjn" class="">
+			<span id="name"></span>
+		</div>
+		<div id="Desc_aaaaaaa" class="">
+			<span id="desc">1/10</span>
+		</div>
+
+		<div id="Item_Info">
+			<span>Progress...</span>
+		</div>
+	</div>
+
+	<div id="ItemInfo" class="finished" style="display:none">
+		<svg class="Background">
+			<rect id="Background" rx="4" ry="4" x="0" y="0" width="205" height="160">
+			</rect>
+		</svg>
+		<div id="BarraSuperior">
+			<svg class="FundoBarra" style="-webkit-app-region: drag">
+				<rect id="FundoBarra" rx="3" ry="3" x="0" y="0" width="203" height="19">
+				</rect>
+			</svg>
+			<div id="Fechar" style="cursor: pointer;-webkit-app-region: no-drag;" onclick="closeApp()">
+				<svg class="Linha_1" viewBox="0 0 9 9">
+					<path id="Linha_1" d="M 0 0 L 9 9">
+					</path>
+				</svg>
+				<svg class="Linha_2" viewBox="0 0 9 9">
+					<path id="Linha_2" d="M 9 0 L 0 9">
+					</path>
+				</svg>
+			</div>
+		</div>
+		<div id="Item">
+			<svg class="Icon_material-error" viewBox="3 3 30 30">
+				<path id="Icon_material-error"
+					d="M 18 3 C 9.720000267028809 3 3 9.720000267028809 3 18 C 3 26.27999877929688 9.719999313354492 33 18 33 C 26.28000068664551 33 33 26.28000068664551 33 18 C 33 9.719999313354492 26.28000068664551 3 18 3 Z M 19.5 25.5 L 16.5 25.5 L 16.5 22.5 L 19.5 22.5 L 19.5 25.5 Z M 19.5 19.5 L 16.5 19.5 L 16.5 10.5 L 19.5 10.5 L 19.5 19.5 Z"
+					fill="green">
+				</path>
+			</svg>
+		</div>
+		<div id="vwaaaaaave_c21_sunsetbg" class="">
+			<span id="classname"></span>
+		</div>
+		<div id="Name_fewkjfjikefjn" class="">
+			<span id="name"></span>
+		</div>
+		<div id="Desc_aaaaaaa" class="">
+			<span id="desc">Finished!</span>
+		</div>
+
+		<div id="Item_Info">
+			<span>Finished</span>
+		</div>
+	</div>
+
+</body>
+
+</html>
