@@ -14,7 +14,9 @@ const d = new Date();
 const logFile = path.join(appPath, "/logs/", `LOG-${d.getDay()}-${d.getMonth()}-${d.getFullYear()}.txt`);
 
 if (!existsSync(path.join(appPath, '/logs')))
-    mkdir(path.join(appPath, '/logs'));
+    mkdir(path.join(appPath, '/logs'), function (err) {
+        if (err) console.log('error', err);
+    });
 
 function log(message) {
     console.log(`[LOG] => ${message}`);
@@ -511,7 +513,7 @@ app.on('ready', () => {
         }
     })
     mainWindow.loadFile(path.join(__dirname, 'gui', 'Home.html'))
-    mainWindow.webContents.openDevTools()
+    //mainWindow.webContents.openDevTools()
     mainWindow.once('ready-to-show', () => {
         mainWindow.show();
         if (!existsSync(path.join(appPath, 'configuration.json'))) {
