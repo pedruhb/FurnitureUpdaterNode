@@ -38,46 +38,82 @@ function createDefaultConfig() {
 }
 
 function getFurnidata() {
-    log(`Loading furnidata.json file from ${configData.urlSettings.furnidata}`)
-    setAction("Loading furnidata.json file...");
-    axios.get(configData.urlSettings.furnidata).then(resp => {
-        setAction("Processing furnidata.json file...");
-        log("Processing furnidata.json file...")
-        processItems(resp.data);
-    }).catch(
-        function (error) {
-            console.log(error);
-            setAction("Error loading furnidata.json");
-            log(`Error loading furnidata.json => ${error}`)
-            errorAlert("Error loading furnidata.json");
-        }
-    );
+    try {
+        log(`Loading furnidata.json file from ${configData.urlSettings.furnidata}`)
+        setAction("Loading furnidata.json file...");
+        axios.get(configData.urlSettings.furnidata).then(resp => {
+            setAction("Processing furnidata.json file...");
+            log("Processing furnidata.json file...")
+            processItems(resp.data);
+        }).catch(
+            function (error) {
+                console.log(error);
+                setAction("Error loading furnidata.json");
+                log(`Error loading furnidata.json => ${error}`)
+                errorAlert("Error loading furnidata.json");
+            }
+        );
+    } catch {
+        setAction("Configuration.json corrupted...");
+        createDefaultConfig();
+        getFurnidata();
+    }
 }
 
 async function downloadFiles(furniline) {
     log(`Starting files download => ${furniline}`);
+
+    progressView = new BrowserWindow({
+        width: 226,
+        height: 184,
+        titleBarStyle: 'hiddenInset',
+        autoHideMenuBar: true,
+        show: false,
+        frame: false,
+        transparent: true,
+        resizable: false,
+        titleBarOverlay: true,
+        parent: addItem,
+        modal: true,
+        webPreferences: {
+            nodeIntegration: true,
+            contextIsolation: false,
+            enableRemoteModule: true
+        }
+    });
+    progressView.loadFile(path.join(__dirname, 'gui', 'Progress.html'));
+    progressView.once('ready-to-show', () => {
+        progressView.show();
+    });
+
     for (var i = 0; Furnilines.length > i; i++) {
         for (var e = 0; Furnilines[i].roomItems.length > e; e++) {
             if (Furnilines[i].furniline != furniline) continue;
-
-            downloadFile(String(configData.urlSettings.swf).replace("%revision%", Furnilines[i].roomItems[e].revision).replace("%classname%", String(Furnilines[i].roomItems[e].classname).split("*")[0]),
+            setAction(`Downloading ${Furnilines[i].roomItems[e].classname}`);
+            await downloadFile(String(configData.urlSettings.swf).replace("%revision%", Furnilines[i].roomItems[e].revision).replace("%classname%", String(Furnilines[i].roomItems[e].classname).split("*")[0]),
                 path.join(String(configData.pathSettings.swf), `${String(Furnilines[i].roomItems[e].classname).split("*")[0]}.swf`));
+            progressView.send("progress", String(Furnilines[i].roomItems[e].classname).split("*")[0], Furnilines[i].roomItems[e].revision, e, Furnilines[i].roomItems.length, String(configData.urlSettings.icon))
 
-            downloadFile(String(configData.urlSettings.icon).replace("%revision%", Furnilines[i].roomItems[e].revision).replace("%classname%", String(Furnilines[i].roomItems[e].classname).replace("*", "_")),
+            await downloadFile(String(configData.urlSettings.icon).replace("%revision%", Furnilines[i].roomItems[e].revision).replace("%classname%", String(Furnilines[i].roomItems[e].classname).replace("*", "_")),
                 path.join(String(configData.pathSettings.icon), `${String(Furnilines[i].roomItems[e].classname).replace("*", "_")}_icon.png`));
+            progressView.send("progress", String(Furnilines[i].roomItems[e].classname).split("*")[0], Furnilines[i].roomItems[e].revision, e, Furnilines[i].roomItems.length, String(configData.urlSettings.icon))
 
         }
         for (var e = 0; Furnilines[i].wallItems.length > e; e++) {
             if (Furnilines[i].furniline != furniline) continue;
-
-            downloadFile(String(configData.urlSettings.swf).replace("%revision%", Furnilines[i].wallItems[e].revision).replace("%classname%", String(Furnilines[i].wallItems[e].classname).split("*")[0]),
+            setAction(`Downloading ${Furnilines[i].wallItems[e].classname}`);
+            await downloadFile(String(configData.urlSettings.swf).replace("%revision%", Furnilines[i].wallItems[e].revision).replace("%classname%", String(Furnilines[i].wallItems[e].classname).split("*")[0]),
                 path.join(String(configData.pathSettings.swf), `${String(Furnilines[i].wallItems[e].classname).split("*")[0]}.swf`));
+            progressView.send("progress", String(Furnilines[i].wallItems[e].classname).replace("*", "_"), Furnilines[i].wallItems[e].revision, e, Furnilines[i].wallItems.length, String(configData.urlSettings.icon))
 
-            downloadFile(String(configData.urlSettings.icon).replace("%revision%", Furnilines[i].wallItems[e].revision).replace("%classname%", String(Furnilines[i].wallItems[e].classname).replace("*", "_")),
+            await downloadFile(String(configData.urlSettings.icon).replace("%revision%", Furnilines[i].wallItems[e].revision).replace("%classname%", String(Furnilines[i].wallItems[e].classname).replace("*", "_")),
                 path.join(String(configData.pathSettings.icon), `${String(Furnilines[i].wallItems[e].classname).replace("*", "_")}_icon.png`));
+            progressView.send("progress", String(Furnilines[i].wallItems[e].classname).replace("*", "_"), Furnilines[i].wallItems[e].revision, e, Furnilines[i].wallItems.length, String(configData.urlSettings.icon))
 
         }
     }
+
+    progressView.send("finished");
 }
 
 function getitemByClassname(classname) {
@@ -114,7 +150,7 @@ function processItems(value) {
             Furnilines.find(x => x.furniline === item.furniline).wallItems.push(new Item(item.id, item.classname, item.furniline, item.revision, item.name, item.description, null, null, null, null));
         }
         for (var i = 0; Furnilines.length > i; i++) {
-            mainWindow.send("addFurnilineMenu", Furnilines[i].furniline);
+            mainWindow.send("addFurnilineMenu", Furnilines[i].furniline, (Furnilines[i].roomItems.length + Furnilines[i].wallItems.length));
         }
         log(`Ready! ${(roomItemsAmount + wallItemsAmount)} items loaded in ${Furnilines.length} furnilines!`);
         setAction(`Ready! ${(roomItemsAmount + wallItemsAmount)} items loaded in ${Furnilines.length} furnilines!`);
@@ -168,7 +204,7 @@ ipcMain.on("saveSettings", (event, json) => {
     writeFile(path.join(appPath, 'configuration.json'), JSON.stringify(json), function (callback) { });
     event.reply("setSettings", json);
     setAction("Settings saved!");
-    log(`Settings saved! => ${json}`);
+    log(`Settings saved! => ${path.join(appPath, 'configuration.json')}`);
 });
 
 ipcMain.on("closeApp", () => {
@@ -203,7 +239,7 @@ ipcMain.on("OpenItemInfo", (event, classname) => {
 
 ipcMain.on("loadItems", (event) => {
     for (var i = 0; Furnilines.length > i; i++) {
-        event.reply("addFurnilineMenu", Furnilines[i].furniline);
+        event.reply("addFurnilineMenu", Furnilines[i].furniline, (Furnilines[i].roomItems.length + Furnilines[i].wallItems.length));
     }
 });
 
@@ -263,7 +299,7 @@ ipcMain.on("startAddItems", async (event, furniline, neworexisting, selectPage, 
     });
 
     log(`Add items => FL: ${furniline} / NoE: ${neworexisting} / SP: ${selectPage} / PN: ${pageName} / PID: ${parentPageId}`)
-    downloadFiles(furniline);
+    await downloadFiles(furniline);
 
     /* MySQL Connection */
     setAction("MySQL Connection....");
@@ -292,6 +328,10 @@ ipcMain.on("startAddItems", async (event, furniline, neworexisting, selectPage, 
             errorAlert("MySQL Error!");
             log(`MySQL Error => ${error}`);
             return false;
+        } else {
+            setTimeout(() => {
+                mySqlCon.query("SELECT 1+1");
+            }, 1000);
         }
     });
 
@@ -419,8 +459,8 @@ ipcMain.on("startAddItems", async (event, furniline, neworexisting, selectPage, 
 
 async function downloadFile(url, filepath) {
     try {
-        log(`Downloading ${url} => ${filepath}.`);
-        axios({
+        //log(`Downloading ${url} => ${filepath}.`);
+        await axios({
             method: "get",
             url: url,
             responseType: "stream"

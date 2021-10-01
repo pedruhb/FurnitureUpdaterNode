@@ -109,7 +109,7 @@ ipcRenderer.on("setSettings", function (evt, rsettings) {
     }
 });
 
-ipcRenderer.on("addFurnilineMenu", function (evt, furniline) {
+ipcRenderer.on("addFurnilineMenu", function (evt, furniline, itemsCount) {
     if (furniline == null || furniline.length == 0) itemName = "SEM NOME"; else itemName = furniline;
     var novoitem = '<div class="row"><div class="col" style="overflow: hidden; cursor:pointer" onclick="openItems(\'' + furniline + '\')">' +
         '    <div id="furnilineItem">' +
@@ -118,7 +118,7 @@ ipcRenderer.on("addFurnilineMenu", function (evt, furniline) {
         '           </rect>' +
         '        </svg>' +
         '        <div id="vaporwave" style="margin-top: -147px;">' +
-        '            <span>' + itemName + '</span>' +
+        '            <span>' + itemName + ' - ' + itemsCount + '</span>' +
         '        </div>' +
         '        <svg class="Icon_awesome-arrow-alt-circle-" viewBox="0.563 0.563 13.313 13.313"' +
         '            style="margin-top: -43px;margin-left: 130px;">' +
